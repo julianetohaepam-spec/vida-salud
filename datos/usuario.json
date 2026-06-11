@@ -1,0 +1,13 @@
+[
+    {
+        "usuario":"admin",
+        "password":"1234",
+        "rol":"administrador"
+    },
+    {
+        "usuario":"paciente",
+        "password":"1234",
+        "rol":"paciente"
+    }
+]
+    

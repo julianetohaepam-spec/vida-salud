@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia Salud</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<header>
+    <h1>Farmacia vida y Salud</h1>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#consulta">Consulta</a></li>
+            <li><a href="admin.html">Administración</a></li>
+        </ul>
+    </nav>
+</header>
+<section id="inicio" class="banner">
+    <h2>Tu salud es nuestra prioridad</h2>
+    <p>Atención farmacéutica profesional y productos de calidad.</p>
+</section>
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+        Somos una farmacia comprometida con el bienestar de nuestros
+        pacientes, ofreciendo medicamentos, asesoramiento y atención personalizada.
+        La Farmacia “ Vida y Salud” es una empresa dedicada a la dispensación de medicamentos y productos sanitarios, 
+        fundada en el año 2010 en la localidad de Buena Esperanza 1. 
+        Nació con el propósito de ofrecer un servicio farmacéutico accesible, 
+        seguro y de calidad a la comunidad, contribuyendo al bienestar y la prevención de enfermedades.
+    </p>
+</section>
+<section id="servicios">
+    <h2>Servicios</h2>
+    <div class="contenedor-servicios">
+        <div class="caja">
+            <h3>Venta de Medicamentos</h3>
+            <p>Medicamentos certificados y seguros.</p>
+        </div>
+        <div class="caja">
+            <h3>Control de Presión</h3>
+            <p>Seguimiento de la presión arterial.</p>
+        </div>
+        <div class="caja">
+            <h3>Asesoramiento</h3>
+            <p>Información profesional sobre tratamientos.</p>
+        </div>
+    </div>
+</section>
+<section id="productos">
+    <h2>Productos Disponibles</h2>
+    <div id="lista-productos"></div>
+</section>
+<section id="consulta">
+    <h2>Registro para Consulta</h2>
+    <form id="formPaciente">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="number" id="edad" placeholder="Edad" required>
+        <select id="sexo" required>
+            <option>Masculino</option>
+            <option>Femenino</option>
+            <option>Otro</option>
+        </select>
+        <input type="tel" id="telefono" placeholder="Teléfono" required>
+        <input type="email" id="correo" placeholder="Correo electrónico">
+        <textarea id="motivo" placeholder="Motivo de la consulta"></textarea>
+        <textarea id="alergias" placeholder="Alergias"></textarea>
+        <textarea id="medicamentos" placeholder="Medicamentos actuales"></textarea>
+        <button type="submit">Registrar Consulta</button>
+
+    </form>
+    <div id="mensaje"></div>
+</section>
+<section id="admin">
+    <h2>Panel de Administración</h2>
+    <div class="panel">
+        <input type="text" id="nuevoNombre" placeholder="Nombre del producto">
+        <input type="number" id="nuevoPrecio" placeholder="Precio">
+        <input type="number" id="nuevoStock" placeholder="Stock">
+        <button id="btnAgregar">
+            Agregar Producto
+        </button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Stock</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody id="tablaProductos">
+        </tbody>
+    </table>
+</section>
+<footer>
+    <p>© 2026 Farmacia Vida y Salud - Gracias por confiar en Nosotros</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

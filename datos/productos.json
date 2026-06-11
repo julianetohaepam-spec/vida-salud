@@ -1,0 +1,20 @@
+[
+    {
+        "nombre":"Paracetamol",
+        "precio":1500,
+        "stock":50,
+        "descripcion":"Alivia el dolor y la fiebre."
+    },
+    {
+        "nombre":"Ibuprofeno",
+        "precio":2500,
+        "stock":30,
+        "descripcion":"Antiinflamatorio y analgésico."
+    },
+    {
+        "nombre":"Vitamina C",
+        "precio":3000,
+        "stock":40,
+        "descripcion":"Refuerza el sistema inmunológico."
+    }
+]
